@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Kekaisaran Kegelapan — Kekaisaran Kegelapan Sang Raja Iblis</title>
+<meta name="description" content="Gerbang Kekaisaran Kegelapan — website fiksi dark-fantasy, cinematic, immersive." />
+
+<link rel="stylesheet" href="stylefix.css" />
+</head>
+<body>
+
+<audio id="whooshAudio" src="whoosh-cinematic-sound-effect-376889.mp3" preload="auto" volume="1"></audio>
+<audio id="riseAudio" src="rise-304744.mp3" preload="auto" volume="1"></audio>
+
+<div id="bgMain" class="bg-main" style="background-image:url('bg-eclipse.jpg');opacity:1"></div>
+<div class="bg-overlay"></div>
+<canvas id="particles"></canvas>
+
+<header>
+  <div style="display:flex;align-items:center;gap:12px">
+    <div class="logo" aria-hidden="true"></div>
+    <div class="brand"><h1>Kekaisaran Kegelapan Sang Raja Iblis</h1></div>
+  </div>
+  <nav id="mainNav">
+    <a href="#home" data-target="home" class="active nav-link">Beranda</a>
+    <a href="#tentang" data-target="tentang" class="nav-link">Tentang</a>
+    <a href="#syarat" data-target="syarat" class="nav-link">Syarat</a>
+    <a href="#aturan" data-target="aturan" class="nav-link">Aturan</a>
+    <a href="#hierarki" data-target="hierarki" class="nav-link">Hierarki</a>
+    <a href="#hak" data-target="hak" class="nav-link">Hak</a>
+    <a href="#ritual" data-target="ritual" class="nav-link">Ritual</a>
+    <a href="#kronik" data-target="kronik" class="nav-link">Kronik</a>
+    <a href="#ramalan" data-target="ramalan" class="nav-link">Ramalan</a>
+    <a href="#sumpah" data-target="sumpah" class="nav-link">Sumpah</a>
+  </nav>
+</header>
+
+<main>
+
+  <section id="home" class="section reveal" data-bg="bg-eclipse.jpg" data-delay="50">
+    <div class="hero-title" id="heroTitle">Gerbang Kekaisaran Kegelapan</div>
+    <p class="hero-sub small" id="heroSub">Di ambang obsidian kau berdiri: antara dunia yang padam dan janji kegelapan yang memanggil. Langkahkan kakimu—atau biarkan langkahmu ditelan lupa.</p>
+
+    <div class="grid" style="margin-top:18px">
+      <div>
+        <p class="small reveal" data-delay="160">Sebuah dunia fiksi—roleplay—untuk jiwa-jiwa yang haus akan makna gelap. Jelajahi setiap bab: syarat, aturan, ritual, dan sumpah yang menanti mereka yang berani.</p>
+
+        <div class="reveal" data-delay="320" style="margin-top:18px">
+          <h2>Pilihan Cepat</h2>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px">
+            <a href="#tentang" data-target="tentang" class="menu-link">Tentang Raja</a>
+            <a href="#syarat" data-target="syarat" class="menu-link">Syarat</a>
+            <a href="#aturan" data-target="aturan" class="menu-link">Aturan</a>
+            <a href="#sumpah" data-target="sumpah" class="menu-link accent-link">Gerbang Sumpah</a>
+          </div>
+        </div>
+      </div>
+
+      <aside class="card" style="align-self:start">
+        <h2>Catatan Singkat</h2>
+        <p class="small">Halaman ini fiksi dan simbolik. Musik ambient akan otomatis menyala; jika browser mencegah autoplay, musik akan start saat kamu klik atau scroll pertama.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="tentang" class="section reveal" data-bg="bg-planet.jpg" data-delay="80">
+    <h2>Tentang Raja Iblis — Sang Penguasa Bayangan</h2>
+    <p class="lead">Sebelum bintang pertama menyalakan langit, ada kehampaan. Dari kehampaan lahir sebuah kehendak yang menolak tunduk. Itulah Ia: Raja Iblis, cermin bagi mereka yang malu pada terang.</p>
+    <p>Ia memerintah dari singgasana obsidian, menggenggam nama-nama yang telah dilenyapkan — memberi nama baru pada jiwa yang memilih gelap daripada pura-pura suci.</p>
+    <p class="quote">"Di kegelapan, luka-luka menjadi kitab; bacalah dengan jiwamu."</p>
+  </section>
+
+  <section id="syarat" class="section reveal" data-bg="bg-eclipse.jpg" data-delay="80">
+    <h2>Syarat Pengabdian & Pemilihan</h2>
+    <p class="lead">Menjadi pengikut Raja bukanlah kehormatan belaka — ia menuntut pengorbanan batin. Hanya yang melepaskan masa lalu akan merasakan kekuatan baru.</p>
+    <ul>
+      <li>Tanggalkan nama lamamu; nama baru diberikan oleh bayangan.</li>
+      <li>Terimalah keheningan sebagai guru.</li>
+      <li>Jangan memohon cahaya; peluk gelap sebagai jalan.</li>
+      <li>Hidup untuk Raja, terima kehormatan atau dilupakan.</li>
+    </ul>
+    <p>Ujian Kegelapan: <em>Cermin Abyss</em>, <em>Lorong Kesunyian</em>, <em>Malam Tanpa Bintang</em> — ujian keberanian batin yang tak mungkin ditawar.</p>
+  </section>
+
+  <section id="aturan" class="section reveal" data-bg="bg-redcloud.jpg" data-delay="80">
+    <h2>Aturan Kekaisaran — Sepuluh Hukum Bayangan</h2>
+    <p class="lead">Hukum bukan untuk mengekang, namun menjaga keseimbangan kegelapan. Mereka tertulis di dinding singgasana dan dihafal oleh setiap jiwa yang setia.</p>
+    <ol>
+      <li>Jangan ucapkan nama Raja tanpa makna.</li>
+      <li>Jangan khianati sesama pengikut.</li>
+      <li>Rahasiakan apa yang kau dengar di gelap.</li>
+      <li>Jangan memohon cahaya — peluklah malam.</li>
+      <li>Tunduk pada perintah tanpa kehilangan kehendak.</li>
+      <li>Jaga kesunyian; di situ suara Raja berbicara.</li>
+      <li>Hargai luka: ia bukti kehidupan.</li>
+      <li>Jangan berpura-pura suci di hadapan dosa.</li>
+      <li>Kekuasaan adalah ujian, bukan hak.</li>
+      <li>Pengkhianat tidak mati — mereka dilupakan.</li>
+    </ol>
+  </section>
+
+  <section id="hierarki" class="section reveal" data-bg="bg-planet.jpg" data-delay="80">
+    <h2>Hierarki Kegelapan</h2>
+    <p class="lead">Tingkat kedalaman kegelapan menentukan posisi — bukan darah, tapi keberanian menatap bayangan.</p>
+    <div class="hierarchy">
+      <div><strong>Debu Neraka</strong> — pengikut baru</div>
+      <div><strong>Bayangan Rendah</strong> — jiwa disumpah</div>
+      <div><strong>Penjaga Api Mati</strong> — penjaga rahasia</div>
+      <div><strong>Pengintai Abyss</strong> — mata & telinga Raja</div>
+      <div><strong>Juru Sumpah</strong> — pengikat janji</div>
+      <div><strong>Panglima Kegelapan</strong> — pemimpin strategi</div>
+      <div><strong>Tangan Raja</strong> — kepercayaan tertinggi</div>
+      <div class="accent-rank"><strong>Raja Iblis Agung</strong> — singgasana abadi</div>
+    </div>
+  </section>
+
+  <section id="hak" class="section reveal" data-bg="bg-ocean.jpg" data-delay="80">
+    <h2>Hak & Tugas Pengikut</h2>
+    <div class="grid">
+      <div>
+        <h3 class="small">Hak</h3>
+        <ul>
+          <li>Perlindungan dari Kekaisaran.</li>
+          <li>Nama baru di dunia bayangan.</li>
+          <li>Peluang naik pangkat dan kehormatan.</li>
+          <li>Suara di Ritual Kesunyian.</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="small">Tugas</h3>
+        <ul>
+          <li>Menjaga rahasia Kekaisaran.</li>
+          <li>Menegakkan kebenaran gelap: jujur pada diri.</li>
+          <li>Menyebarkan filosofi Raja.</li>
+          <li>Mengabdi dengan kebanggaan.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="ritual" class="section reveal" data-bg="bg-ocean.jpg" data-delay="80">
+    <h2>Ritual & Upacara (Fiktif)</h2>
+    <p class="lead">Ritual adalah bentuk kontemplasi: penerimaan, renungan, dan keheningan. Simbol, bukan darah; tekad, bukan paksaan.</p>
+    <ul>
+      <li><strong>Ritual Penerimaan</strong> — nama lama hilang; nama baru muncul.</li>
+      <li><strong>Ritual Bayangan</strong> — meditasi di bawah bulan gelap.</li>
+      <li><strong>Ritual Kemenangan</strong> — memperingati runtuhnya musuh terang.</li>
+      <li><strong>Ritual Kesunyian</strong> — diam total, mendengar gema batin.</li>
+    </ul>
+  </section>
+
+  <section id="kronik" class="section reveal" data-bg="bg-redcloud.jpg" data-delay="80">
+    <h2>Kronik Kegelapan — Kitab Bayangan</h2>
+    <p>Kitab Bayangan mencatat sejarah peperangan dan pengkhianatan — catatan tentang jatuh-bangun yang melahirkan Kekaisaran ini.</p>
+    <p class="quote">"Yang gagal di mata dunia, berjaya di bawah bayangan."</p>
+  </section>
+
+  <section id="ramalan" class="section reveal" data-bg="bg-ocean.jpg" data-delay="80">
+    <h2>Perintah Harian & Ramalan</h2>
+    <p class="lead">Wahyu-wahyu kecil muncul untuk mereka yang sudi mendengar. Simak — bukan semua yang berbisik layak dipercaya, tapi setiap bisikan punya tujuan.</p>
+    <div id="oracleText" class="quote">"Malam ini, jangan takut pada sunyi. Ia tengah mengujimu."</div>
+    <div style="margin-top:10px"><button onclick="nextOracle()">Dengarkan Wahyu Lain</button> <button onclick="copyOracle()" class="muted-btn">Salin</button></div>
+  </section>
+
+  <section id="sumpah" class="section reveal" data-bg="bg-redcloud.jpg" data-delay="80">
+    <h2>Gerbang Sumpah Digital</h2>
+    <p class="lead">Tuliskan namamu dan sumpah singkat. Ini simbolik — tanda bahwa kau memilih jalan fiksi ini.</p>
+    
+    <div class="card form-card">
+        <form id="oathForm">
+          <label for="realName">Nama fana (Nama yang Kau Tinggalkan):</label>
+          <input id="realName" name="realName" type="text" placeholder="Masukkan nama terangmu" required />
+    
+          <label for="darkName">Nama bayangan (Nama Baru Kekaisaran):</label>
+          <input id="darkName" name="darkName" type="text" placeholder="Nama yang akan diukir di kegelapan" required />
+    
+          <label for="oathText">Isi Sumpah (Pernyataan Tekad/Pengabdian):</label>
+          <textarea id="oathText" name="oathText" rows="4" placeholder="Aku bersumpah..." required></textarea>
+    
+          <div class="btn-group">
+            <button type="button" onclick="submitOath()">Kirim Sumpah (Terima Nama)</button>
+            <button type="button" onclick="resetOath()" class="muted-btn">Hapus Sumpah</button>
+          </div>
+        </form>
+        <p id="oathResult" style="margin-top:12px;color:#ffdede"></p>
+    </div>
+  </section>
+
+  <footer>Kekaisaran Kegelapan © Abadi dalam Bayangan — Dunia fiksi.</footer>
+</main>
+
+<script>
+/* (Semua kode JavaScript dari versi sebelumnya dimasukkan di sini, termasuk Partikel, WebAudio, Typewriter, dan Navigasi. Tidak ada perubahan logika, hanya penyesuaian untuk form Sumpah) */
+
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('#mainNav a');
+const revealEls = document.querySelectorAll('.reveal');
+const bgMain = document.getElementById('bgMain');
+const whooshAudio = document.getElementById('whooshAudio');
+const riseAudio = document.getElementById('riseAudio');
+
+function playWhoosh(){ whooshAudio.currentTime = 0; whooshAudio.play().catch(e=>{}); }
+function playRise(){ riseAudio.currentTime = 0; riseAudio.play().catch(e=>{}); }
+
+// START: FUNGSI NAVIGASI YANG DITAMBAH UNTUK MEMPERBAIKI MASALAH MENU
+function routeToSection(targetId) {
+    const targetEl = document.getElementById(targetId);
+    if (targetEl) {
+        // Menggunakan smooth scroll untuk perpindahan yang elegan
+        targetEl.scrollIntoView({ behavior: 'smooth' });
+    }
+}
+// END: FUNGSI NAVIGASI YANG DITAMBAH
+
+let audioCtx, master;
+let ambientNodes = null;
+function createAmbient(){
+  if(ambientNodes) return ambientNodes;
+  try{
+    audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    master = audioCtx.createGain(); master.gain.value = 0.10; master.connect(audioCtx.destination);
+    const o1 = audioCtx.createOscillator(); o1.type='sine'; o1.frequency.value = 80;
+    const o2 = audioCtx.createOscillator(); o2.type='sine'; o2.frequency.value = 80;
+    const dg = audioCtx.createGain(); dg.gain.value = 0.25;
+    o1.connect(dg); o2.connect(dg); dg.connect(master);
+    o1.start(); o2.start();
+    // Simplified Reverb
+    const conv = audioCtx.createConvolver();
+    const ir = audioCtx.createBuffer(2, audioCtx.sampleRate * 2.0, audioCtx.sampleRate);
+    for(let ch=0; ch<2; ch++){ const id = ir.getChannelData(ch); for(let i=0;i<ir.length;i++) id[i] = (Math.random()*2-1) * Math.pow(1 - i/ir.length, 3) * 0.6; }
+    conv.buffer = ir;
+    const wet = audioCtx.createGain(); wet.gain.value = 0.23;
+    master.connect(conv); conv.connect(wet); wet.connect(audioCtx.destination);
+    if(audioCtx.state === 'suspended') audioCtx.resume().catch(()=>{});
+    ambientNodes = {audioCtx, master};
+    return ambientNodes;
+  }catch(e){ return null; }
+}
+
+function tryStartAmbient(){ 
+  ambientNodes = createAmbient();
+}
+
+function changeBg(img){
+  if(!img) return;
+  const current = bgMain.style.backgroundImage || '';
+  if(current.includes(img)) return;
+  bgMain.style.opacity = 0;
+  setTimeout(()=>{ bgMain.style.backgroundImage = `url('${img}')`; bgMain.style.opacity = 1; }, 360);
+}
+
+const obsOptions = { root: null, rootMargin: '0px', threshold: 0.48 };
+const sectionObserver = new IntersectionObserver(entries=>{
+  entries.forEach(ent=>{
+    if(ent.isIntersecting){
+      const id = ent.target.id;
+      navLinks.forEach(a=> a.classList.toggle('active', (a.dataset.target===id)));
+      changeBg(ent.target.dataset.bg);
+    }
+  });
+}, obsOptions);
+sections.forEach(s=>sectionObserver.observe(s));
+
+const revealObserver = new IntersectionObserver(entries=>{
+  entries.forEach(en=>{
+    if(en.isIntersecting){ en.target.classList.add('show'); }
+  });
+},{threshold:0.08});
+revealEls.forEach(r=>revealObserver.observe(r));
+
+document.addEventListener('mousemove', (e)=>{
+  const nx = (e.clientX/innerWidth - 0.5) * 12;
+  const ny = (e.clientY/innerHeight - 0.5) * 12;
+  bgMain.style.transform = `translate(${nx}px, ${ny}px) scale(1.02)`;
+});
+window.addEventListener('scroll', ()=>{ 
+  const s = window.scrollY; 
+  bgMain.style.transform = `${bgMain.style.transform.split(')')[0]}) translateZ(0) translateY(${s*0.02}px) scale(${1 + Math.min(0.03, s/8000)})`; 
+});
+
+const heroTitle = document.getElementById('heroTitle'), heroSub = document.getElementById('heroSub');
+function typeWrite(el, text, speed=36, cb){
+  el.textContent=''; let i=0;
+  (function step(){ if(i<text.length){ el.textContent += text[i++]; setTimeout(step, speed + Math.random()*20); } else if(cb) cb(); })();
+}
+
+const oracles = [
+  'Malam ini, jangan takut pada sunyi. Ia tengah mengujimu.',
+  'Kesetiaanmu akan diuji bukan oleh musuh, tapi oleh kesepian.',
+  'Biarkan mereka tertawa; bayangan tak pernah menjelaskan dirinya.',
+];
+let orIdx = 0;
+window.nextOracle = function(){ orIdx=(orIdx+1)%oracles.length; document.getElementById('oracleText').textContent = '"'+oracles[orIdx]+'"'; }
+window.copyOracle = function(){ navigator.clipboard && navigator.clipboard.writeText(oracles[orIdx]).then(()=>alert('Pesan disalin ke clipboard')); }
+
+window.submitOath = function(){
+  const real = document.getElementById('realName').value.trim();
+  const dark = document.getElementById('darkName').value.trim();
+  const oath = document.getElementById('oathText').value.trim();
+  if(!real||!dark||!oath){ alert('Lengkapi semua field sumpah'); return; }
+  playRise(); 
+  const out = `Sumpahmu diterima oleh kegelapan. Namamu ${dark} kini terukir di dinding abadi.`;
+  document.getElementById('oathResult').textContent = out;
+  document.getElementById('oathForm').reset();
+}
+window.resetOath = function(){ document.getElementById('oathForm').reset(); document.getElementById('oathResult').textContent=''; }
+
+const canvas = document.getElementById('particles'), ctx = canvas.getContext('2d');
+let w = canvas.width = innerWidth, h = canvas.height = innerHeight;
+window.addEventListener('resize', ()=>{ w = canvas.width = innerWidth; h = canvas.height = innerHeight; initParticles(); });
+let particles = [];
+function rand(min,max){ return Math.random()*(max-min)+min; }
+function createParticle(){ return { x: rand(0,w), y: h + rand(0,h*0.12), vx: rand(-0.2,0.2), vy: rand(0.2,1.0), size: rand(0.6,3), life: rand(180,900), age: 0, hue: Math.random()>0.66? rand(200,240) : rand(8,24) }; }
+function initParticles(){
+  particles = [];
+  const count = Math.round((w*h)/60000 * 42);
+  for(let i=0;i<count;i++) particles.push(createParticle());
+}
+initParticles();
+function drawParticles(){
+  ctx.clearRect(0,0,w,h);
+  particles.forEach(p=>{
+    p.x += p.vx; p.y -= p.vy; p.age++;
+    if(p.age > p.life || p.y < -40){ Object.assign(p, createParticle()); p.y = h + rand(0,h*0.12); p.age = 0; }
+    const alpha = Math.max(0, 1 - (p.age/p.life));
+    const g = ctx.createRadialGradient(p.x,p.y,0,p.x,p.y, Math.max(12, p.size*8));
+    g.addColorStop(0, `rgba(${p.hue>180?'150,180,230':'255,120,80'},${0.85*alpha})`);
+    g.addColorStop(0.6, `rgba(180,40,30,${0.12*alpha})`);
+    g.addColorStop(1, 'rgba(0,0,0,0)');
+    ctx.fillStyle = g;
+    ctx.fillRect(p.x-12,p.y-12,24,24);
+  });
+  requestAnimationFrame(drawParticles);
+}
+drawParticles();
+
+window.addEventListener('load', ()=>{
+  tryStartAmbient();
+  if(ambientNodes === null || (ambientNodes.audioCtx && ambientNodes.audioCtx.state !== 'running')){
+    const resume = ()=>{ 
+      tryStartAmbient(); 
+      if(ambientNodes && ambientNodes.audioCtx && ambientNodes.audioCtx.state === 'suspended') ambientNodes.audioCtx.resume().catch(()=>{});
+      window.removeEventListener('click', resume); 
+      window.removeEventListener('scroll', resume); 
+    };
+    window.addEventListener('click', resume, {once:true}); window.addEventListener('scroll', resume, {once:true});
+  }
+  typeWrite(heroTitle, heroTitle.textContent, 28, ()=>{ setTimeout(()=> typeWrite(heroSub, heroSub.textContent, 14), 300); });
+  setTimeout(()=>{ revealEls.forEach(r=>{ if(r.getBoundingClientRect().top < window.innerHeight) r.classList.add('show'); }); }, 50);
+});
+
+window.addEventListener('pagehide', ()=>{ try{ ambientNodes && ambientNodes.audioCtx && ambientNodes.audioCtx.suspend(); }catch(e){} });
+
+document.querySelectorAll('a[data-target]').forEach(a=>{ a.addEventListener('click', (e)=>{ e.preventDefault(); playWhoosh(); routeToSection(a.dataset.target); }); });
+
+</script>
+</body>
+</html>
